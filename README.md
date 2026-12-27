@@ -1,7 +1,8 @@
 <div align="center">
-  <h1>أهلاً، أنا أحمد الوسمان | Ahmad Alosman 👋</h1>
-  <h3>أخصائي دعم فني عن بُعد | أنظمة لينكس | مطوّر أدوات تقنية</h3>
-  <p><b>«أضمن يد لجهازك»</b></p>
+  <h1 dir="rtl">أهلاً، أنا أحمد العثمان 👋</h1>
+  <h2>Ahmad Alosman</h2>
+  <h3 dir="rtl">أخصائي دعم فني عن بُعد | أنظمة لينكس | مطوّر أدوات تقنية</h3>
+  <p dir="rtl"><b>«أضمن يد لجهازك»</b></p>
 </div>
 
 ---
@@ -29,8 +30,8 @@
 
 ### 📊 إحصائيات GitHub الخاصة بي
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ahmad-alosman&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmad-alosman&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
